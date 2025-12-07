@@ -5,5 +5,7 @@
   "dreamTalk": "AcornMan.png",
   "radicleId": "rad:z48bS8vii2QFx5NHxbN3nivG54DjS",
   "submodules": [],
-  "supermodules": []
+  "supermodules": [
+    "rad:z3FcfavSgdFfK24t2TJndcXdXRxGU"
+  ]
 }
